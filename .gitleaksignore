@@ -1,0 +1,6 @@
+# Falsos positivos revisados: nombres de claves de localStorage, no secretos
+e126ee39a07ead9ef2a92bd81f487aded8f43993:clases-html/sesion-06.html:generic-api-key:2746
+e126ee39a07ead9ef2a92bd81f487aded8f43993:clases-html/sesion-01.html:generic-api-key:2518
+e126ee39a07ead9ef2a92bd81f487aded8f43993:clases-html/modulo-esd527.html:generic-api-key:5742
+e126ee39a07ead9ef2a92bd81f487aded8f43993:clases-html/sesion-05.html:generic-api-key:4958
+e126ee39a07ead9ef2a92bd81f487aded8f43993:clases-html/sesion-04.html:generic-api-key:3405
