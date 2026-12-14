@@ -1,0 +1,16 @@
+id_examen,pregunta,nota_docente,nota_ia,discrepancia,categoria_error,causa_raiz,accion_correctiva
+EX-004,Pregunta 2,18,10,-8,Criterio de rúbrica incompleto,La rúbrica no contemplaba el enfoque alternativo que el alumno usó,Añadir excepción en la rúbrica para enfoques alternativos
+EX-007,Pregunta 1,12,20,+8,Alucinación del modelo IA,El LLM asumió que el alumno citó a Russell y Norvig cuando no figuraba en el texto,Ajustar prompt para exigir cita textual exacta y no inferida
+EX-011,Pregunta 3,15,22,+7,Fallo en segmentación de texto,El LLM calificó como respuesta parte del enunciado de la pregunta,Separar claramente preguntas y respuestas con delimitadores
+EX-015,Pregunta 4,20,12,-8,Ambigüedad de redacción del alumno,Letra poco clara y redacción desordenada que el LLM interpretó como error,Clasificar caso dudoso para revisión humana obligatoria
+EX-018,Suma total,65,55,-10,Error aritmético de suma,El LLM sumó mal los parciales de las 4 preguntas (15+15+15+20 = 65 pero anotó 55),Integrar una tool determinista de suma o código Python
+EX-022,Pregunta 2,8,16,+8,Tolerancia excesiva de la IA,El LLM calificó de Bueno un concepto parcialmente incorrecto,Reforzar descripciones del nivel Regular e Insuficiente
+EX-025,Pregunta 3,22,14,-8,Incomprensión de terminología local,El alumno usó terminología técnica regional que el modelo catalogó de incorrecta,Añadir glosario institucional al prompt del sistema
+EX-029,Pregunta 1,14,14,0,Coincidencia perfecta,-,Ninguna
+EX-031,Pregunta 4,10,18,+8,Alucinación de fuentes,El LLM dio por válida una cita inventada por el alumno,Añadir herramienta de verificación cruzada de citas bibliográficas
+EX-035,Pregunta 2,16,16,0,Coincidencia perfecta,-,Ninguna
+EX-038,Suma total,72,62,-10,Error aritmético de suma,Error al trasladar el subtotal de la pregunta 3 a la casilla final,Delegar cálculo final a script determinista
+EX-041,Pregunta 1,5,15,+10,Evaluación benevolente,El LLM asignó puntaje por esfuerzo aparente a una respuesta vacía de contenido,Instruir al LLM que la extensión no sustituye el rigor conceptual
+EX-044,Pregunta 3,19,11,-8,Falta de contexto de clase,El alumno respondió basándose en un debate del aula presencial no registrado en la rúbrica,Incorporar notas de debate de la clase al cuaderno del agente
+EX-047,Pregunta 2,15,15,0,Coincidencia perfecta,-,Ninguna
+EX-049,Pregunta 4,12,20,+8,Confusión de escala,El LLM calificó sobre 25 cuando la pregunta valía 15 puntos,Unificar escala máxima en el encabezado de cada pregunta
