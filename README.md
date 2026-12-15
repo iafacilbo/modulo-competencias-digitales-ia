@@ -1,95 +1,99 @@
-# Módulo de posgrado: Competencias digitales docentes + IA en educación superior
+🇺🇸 English | 🇪🇸 [Español](README.es.md)
 
-> *EN: Complete teaching materials for a 21-hour master's module (UCB, Bolivia) on digital teaching competencies and AI in higher education: six interactive HTML sessions, example Python AI agents, figures and the authoring system used to build them.*
+# Postgraduate Module: Teachers' Digital Competencies + AI in Higher Education
 
-**Material completo del módulo ESD 527 de la Maestría en Educación Superior de la Universidad Católica Boliviana (UCB), sede Santa Cruz, dictado del 6 al 21 de noviembre de 2026.**
+> Complete teaching materials for a 21-hour master's module (UCB, Bolivia) on digital teaching competencies and AI in higher education: six interactive HTML sessions, example Python AI agents, figures and the authoring system used to build them.
 
-![HTML / CSS](https://img.shields.io/badge/HTML%20%2F%20CSS-E34F26?style=flat-square&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![DigCompEdu](https://img.shields.io/badge/DigCompEdu-1F4E79?style=flat-square) ![Moodle](https://img.shields.io/badge/Moodle-F98012?style=flat-square&logo=moodle&logoColor=white) ![Licencia MIT](https://img.shields.io/badge/Licencia%20MIT-yellow?style=flat-square)
+**Complete materials for module ESD 527 of the Master's in Higher Education at the Universidad Católica Boliviana (UCB), Santa Cruz campus, taught November 6–21, 2026.**
+
+![HTML / CSS](https://img.shields.io/badge/HTML%20%2F%20CSS-E34F26?style=flat-square&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![DigCompEdu](https://img.shields.io/badge/DigCompEdu-1F4E79?style=flat-square) ![Moodle](https://img.shields.io/badge/Moodle-F98012?style=flat-square&logo=moodle&logoColor=white) ![MIT License](https://img.shields.io/badge/MIT%20License-yellow?style=flat-square)
 
 ---
 
-## Problema
+## Problem
 
-Los programas de formación docente suelen enseñar herramientas de IA de moda, que caducan en meses. Los participantes (profesionales que se preparan para la docencia universitaria) necesitan **criterio**: decidir qué tareas se delegan a la máquina y qué funciones se protegen como humanas, y poder defender esa postura con evidencia.
+Teacher-training programs tend to teach trendy AI tools that expire within months. Participants (professionals preparing for university teaching) need **judgment**: deciding which tasks to delegate to the machine and which functions to protect as human, and being able to defend that position with evidence.
 
-## Solución
+## Solution
 
-Un módulo de **21 horas en 6 sesiones** con una tesis central:
+A **21-hour module in 6 sessions** with a central thesis:
 
-> La competencia digital docente se define por el criterio para decidir qué se delega a la máquina y qué se protege como función humana, no por el dominio de las herramientas.
+> Digital teaching competence is defined by the judgment to decide what is delegated to the machine and what is protected as a human function, not by mastery of the tools.
 
-Arco del módulo: **usar → entender → decidir → liderar**, con criterios éticos, didácticos y tecnológicos (marcos DigCompEdu, UNESCO ICT-CFT e ISTE).
+Module arc: **use → understand → decide → lead**, with ethical, pedagogical and technological criteria (DigCompEdu, UNESCO ICT-CFT and ISTE frameworks).
 
-| Sesión | Título |
+| Session | Title |
 |---|---|
-| 1 | La IA responde. Usted decide. |
-| 2 | Funcionó una vez. Ahora hágalo verificable. |
-| 3 | Inteligencia artificial agéntica |
-| 4 | El laboratorio agéntico |
-| 5 | Evaluación automatizada y juicio docente |
-| 6 | Evaluación final |
+| 1 | AI answers. You decide. |
+| 2 | It worked once. Now make it verifiable. |
+| 3 | Agentic artificial intelligence |
+| 4 | The agentic lab |
+| 5 | Automated assessment and teacher judgment |
+| 6 | Final assessment |
 
-**Producto integrador:** *Portafolio de Criterio Digital Docente* (autodiagnóstico DigCompEdu, dossier "qué delego / qué protejo", política personal de uso de IA y plan a 12 meses), con rúbrica publicada en Moodle.
+**Capstone product:** *Teacher Digital Judgment Portfolio* (DigCompEdu self-assessment, a "what I delegate / what I protect" dossier, a personal AI-use policy and a 12-month plan), with a rubric published in Moodle.
 
-### Contenido del repositorio
+### Repository contents
 
-| Carpeta | Contenido |
+| Folder | Contents |
 |---|---|
-| `clases-html/` | Las 6 sesiones y la portada del módulo como páginas HTML autónomas e interactivas (guardables en PDF) |
-| `contenido/` | Malla, guías docentes y fichas de contenido por sesión |
-| `sesion-03-ia-agentica/` | Estructura de la sesión de IA agéntica en 5 unidades (descomposición, *reflection*, *tool use* y MCP, evaluaciones, planificación multiagente) + datos de ejemplo sintéticos |
-| `agentes/` | Agentes de ejemplo en Python usados en clase: lector de ensayos/creador de diapositivas, investigador multifuente (Wikipedia, OMS) que redacta ensayo y fábula, y búsqueda con evidencia académica |
-| `figuras/` | 17 figuras didácticas en SVG y PNG |
-| `proyectar/` | Generadores de las diapositivas de proyección |
-| `programa/` | Programa oficial del módulo (HTML/PDF) y sus generadores |
-| `moodle/` | Rúbrica del portafolio |
-| `.claude/` | Reglas y skills de autoría (tono, sistema visual, línea técnica, construir y auditar clases) con las que se produjo el material junto con Claude Code |
+| `clases-html/` | The 6 sessions and the module cover as standalone, interactive HTML pages (savable as PDF) |
+| `contenido/` | Curriculum map, teaching guides and content sheets per session |
+| `sesion-03-ia-agentica/` | Structure of the agentic AI session in 5 units (decomposition, *reflection*, *tool use* and MCP, evaluations, multi-agent planning) + synthetic sample data |
+| `agentes/` | Example Python agents used in class: essay reader/slide creator, multi-source researcher (Wikipedia, WHO) that writes an essay and a fable, and search with academic evidence |
+| `figuras/` | 17 teaching figures in SVG and PNG |
+| `proyectar/` | Generators for the projection slides |
+| `programa/` | Official module syllabus (HTML/PDF) and its generators |
+| `moodle/` | Portfolio rubric |
+| `.claude/` | Authoring rules and skills (tone, visual system, technical line, build and audit classes) used to produce the material together with Claude Code |
 
-## Arquitectura del sistema de autoría
+## Authoring system architecture
 
 ```mermaid
 flowchart LR
-    REF["referencia/<br/>programa oficial"] --> CL["CLAUDE.md + reglas<br/>tono · visual · línea técnica"]
+    REF["referencia/<br/>official syllabus"] --> CL["CLAUDE.md + rules<br/>tone · visual · technical line"]
     CL --> SK["Skills: diseñar-sesion ·<br/>construir-clase · auditar-frontera"]
-    SK --> CT["contenido/ (fichas)"]
-    CT --> H["clases-html/ sesiones"]
+    SK --> CT["contenido/ (content sheets)"]
+    CT --> H["clases-html/ sessions"]
     FIG["figuras/ SVG"] --> H
-    H --> PR["proyectar/ diapositivas"]
-    H --> MO["Moodle: rúbrica y entregas"]
+    H --> PR["proyectar/ slides"]
+    H --> MO["Moodle: rubric and submissions"]
 ```
 
-## Capturas
+## Screenshots
 
-| Sesión 1 | Sesión 3 |
+| Session 1 | Session 3 |
 |---|---|
-| ![Sesión 1](docs/capturas/sesion-01.png) | ![Sesión 3](docs/capturas/sesion-03.png) |
+| ![Session 1](docs/capturas/sesion-01.png) | ![Session 3](docs/capturas/sesion-03.png) |
 
-## Resultados
+## Results
 
-- Módulo dictado completo: **21 horas, 6 sesiones presenciales** (3 viernes y 3 sábados) en la UCB Santa Cruz, noviembre de 2026.
-- 17 de 21 bloques operan con IA; la IA agéntica se enseña **sin código** para participantes no programadores, con los agentes Python como demostración.
-- Resultados cualitativos: los participantes cerraron un portafolio con el programa de una materia, el diseño de una sesión y un instrumento de evaluación, hechos en clase con herramientas de IA verificadas.
+- Module fully delivered: **21 hours, 6 in-person sessions** (3 Fridays and 3 Saturdays) at UCB Santa Cruz, November 2026.
+- 17 of 21 blocks work with AI; agentic AI is taught **without code** for non-programmer participants, with the Python agents as demonstration.
+- Qualitative results: participants closed a portfolio with a course syllabus, a session design and an assessment instrument, all produced in class with verified AI tools.
 
-## Mi rol
+## My role
 
-Docente del módulo. Diseño curricular, redacción de todo el material, figuras, agentes de demostración y sistema de autoría con IA.
+Module instructor. Curriculum design, writing of all the material, figures, demonstration agents and AI-assisted authoring system.
 
-## Cómo ejecutarlo
+## How to run it
 
-Las sesiones se abren directamente en el navegador: `clases-html/sesion-01.html`.
+The sessions open directly in the browser: `clases-html/sesion-01.html`.
 
-Agentes de ejemplo (funcionan en modo sin conexión; con clave usan Gemini):
+Example agents (they work offline; with a key they use Gemini):
 
 ```bash
 pip install google-genai python-pptx beautifulsoup4 pillow
-export GEMINI_API_KEY="tu_clave"     # opcional
+export GEMINI_API_KEY="your_key"     # optional
 python3 agentes/agente-2-investigador/orquestador.py
 ```
 
-> Las claves se leen solo de variables de entorno; el repositorio no contiene credenciales ni datos de estudiantes. Los datos de `sesion-03-ia-agentica/datos_ejemplo/` son sintéticos.
+> Keys are read only from environment variables; the repository contains no credentials or student data. The data in `sesion-03-ia-agentica/datos_ejemplo/` is synthetic.
 
-## Autor
+> **Note:** the course material itself (sessions, guides, rubric) is written in Spanish, the language of instruction.
 
-**Ivan Fabricio Pedraza Araujo** — IA aplicada a educación y automatización · [IA FACIL BOLIVIA](https://github.com/iafacilbo) · Docente de posgrado UCB.
+## Author
 
-Licencia del código: [MIT](LICENSE). Material didáctico © 2026 Ivan Fabricio Pedraza Araujo.
+**Ivan Fabricio Pedraza Araujo** — Applied AI for education and automation · [IA FACIL BOLIVIA](https://github.com/iafacilbo) · UCB postgraduate lecturer.
+
+Code license: [MIT](LICENSE). Teaching material © 2026 Ivan Fabricio Pedraza Araujo.
